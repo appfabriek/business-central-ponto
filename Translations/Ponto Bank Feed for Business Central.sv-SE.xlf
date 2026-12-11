@@ -165,6 +165,18 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Setup - Field API Base URL - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 3287481455 - Field 1324307835 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>After fetching, apply the transactions to open entries, like the Apply Automatically action in the payment reconciliation journal. Applications that you made or accepted yourself are kept. Posting stays manual.</source>
+          <target state="translated">Kopplar transaktionerna till öppna transaktioner efter hämtning, som åtgärden Koppla automatiskt i betalningsavstämningsjournalen. Kopplingar som du själv har gjort eller godkänt behålls. Bokföringen sker fortfarande manuellt.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Setup - Field Apply Automatically - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3287481455 - Field 1324307835 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Apply Automatically</source>
+          <target state="translated">Koppla automatiskt</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Setup - Field Apply Automatically - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Table 3287481455 - Field 652819368 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>The client ID of the API integration in Ponto (myponto.com, Integrations).</source>
           <target state="translated">Klient-ID för API-integrationen i Ponto (myponto.com, Integrationer).</target>
@@ -320,6 +332,12 @@
           <target state="translated">Det går inte att nå Ponto (%1). Är "Allow HttpClient Requests" aktiverat för detta tillägg i Tilläggshantering?</target>
           <note from="Developer" annotates="general" priority="2">%1 = address</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Ponto API - NamedType NoConnectionErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 610960633 - NamedType 2990316990" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The transactions were fetched, but applying them automatically failed: %1</source>
+          <target state="translated">Transaktionerna hämtades, men den automatiska kopplingen misslyckades: %1</target>
+          <note from="Developer" annotates="general" priority="2">%1 = error message</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Ponto Import - NamedType ApplyFailedErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 610960633 - NamedType 3632008725" size-unit="char" translate="yes" xml:space="preserve">
           <source>First link a bank account to Ponto account %1.</source>

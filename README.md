@@ -64,11 +64,15 @@ Using this extension with your bank in production? Please open an issue so other
   bank account with the same IBAN. Shows the current balance and when the bank consent expires; the date turns red
   within 14 days.
 - **Fetch transactions**: adds new transactions as lines in the open Payment Reconciliation Journal of that bank
-  account (it creates one if needed), with counterparty, remittance information and amount. Then use *Apply
-  Automatically* and post as usual.
+  account (it creates one if needed), with counterparty, remittance information and amount.
+- **Apply automatically**: right after fetching, the extension runs Business Central's own *Apply Automatically*
+  on the journal, so the matches with open customer, vendor and bank entries are ready when you open it.
+  It also runs when nothing new came in, so an invoice posted since the last run can still match an earlier bank
+  line. Applications you made or accepted yourself are kept. You review and post; the extension never posts. Turn it
+  off with **Apply Automatically** on the setup page.
 - **No duplicates**: every fetched transaction is logged, also after the journal is posted, so fetching again only
   adds new ones.
-- **Nightly job**: a job queue entry fetches all active accounts every morning at 06:00.
+- **Nightly job**: a job queue entry fetches and applies all active accounts every morning at 06:00.
 - **Read-only**: the extension never initiates payments and never triggers a bank synchronisation itself.
 - **Per company**: each Business Central company has its own Ponto connection.
 
@@ -108,7 +112,7 @@ integrations (for example this one and another accounting tool) is billed twice.
 2. In Business Central, open **Extension Management** → **Manage** → **Upload Extension**, choose the `.app` file and
    **Deploy**.
 3. Assign the permission set **PONTO** to the users who fetch accounts or transactions, and to the user who runs
-   the job queue.
+   the job queue. These users also need the usual permissions for the payment reconciliation journal.
 4. In **Extension Management**, select the extension → **Configure** → turn on **Allow HttpClient Requests**.
    Outbound HTTP calls are blocked per extension by default, for example in sandboxes
    ([Microsoft Learn](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/environment-types)).
@@ -123,17 +127,15 @@ integrations (for example this one and another accounting tool) is billed twice.
    shown only once.
 2. **In Business Central**, search for **Ponto Setup**:
    - Enter the **Client ID**.
-   - Choose **Set client secret** and paste the secret. It is masked and never shown
-     again.
-   - Set the **default fetch-from date**: the first day that is not yet in Business
-     Central.
+   - Choose **Set client secret** and paste the secret. It is masked and never shown again.
+   - Set the **default fetch-from date**: the first day that is not yet in Business Central.
+   - Leave **Apply Automatically** on if you want the new transactions matched right after fetching.
    - Choose **Test connection**, then **Fetch accounts**.
-3. In **Ponto Accounts**: check the linked bank account, turn on **Active** and
-   choose **Fetch Transactions** (under the *…* menu).
+3. In **Ponto Accounts**: check the linked bank account, turn on **Active** and choose **Fetch Transactions** (under the *…* menu).
 4. On the setup page, choose **Schedule nightly job**.
 
-When the **consent expires** column turns red, renew the consent in Ponto. Banks require
-re-authorisation every 180 days.
+When the **consent expires** column turns red, renew the consent in Ponto. Banks require re-authorisation every
+180 days.
 
 To try it without real money: turn on *Sandbox* in the Ponto dashboard, link the test bank and create a sandbox
 integration. Use a Business Central sandbox for that.
@@ -226,6 +228,7 @@ dotnet "$B/alc.dll" /project:"$PWD" /packagecachepath:"$PWD/.alpackages" \
 | codeunit 50401 `Ponto Import` | fetch accounts and transactions, schedule job |
 | codeunit 50402 `Ponto Job` | job queue entry point |
 | codeunit 50403 `Ponto Import Account` | fetch one account in its own transaction |
+| codeunit 50404 `Ponto Apply Account` | apply one account automatically in its own transaction |
 | permission set 50400 `PONTO` | permissions on the objects above |
 
 </details>

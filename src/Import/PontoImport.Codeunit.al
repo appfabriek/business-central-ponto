@@ -7,6 +7,7 @@ codeunit 50401 "Ponto Import"
     var
         PontoApi: Codeunit "Ponto API";
         NoBankAccountErr: Label 'First link a bank account to Ponto account %1.', Comment = '%1 = IBAN';
+        ApplyFailedErr: Label 'The transactions were fetched, but applying them automatically failed: %1', Comment = '%1 = error message';
         NoFromDateErr: Label 'First fill in "Fetch From" on Ponto account %1, or a default date in the Ponto setup.', Comment = '%1 = IBAN';
         MaxPagesTok: Label '200', Locked = true;
         DefaultTimeZoneTok: Label 'W. Europe Standard Time', Locked = true;
@@ -107,7 +108,43 @@ codeunit 50401 "Ponto Import"
                     PontoAccount.Modify();
                 end;
                 Commit();
+
+                // Afletteren in een eigen transactie: mislukt het, dan blijven de opgehaalde regels staan.
+                // Ook zonder nieuwe transacties: een factuur die sinds gisteren is geboekt, kan nu wel passen.
+                PontoAccount.Get(PontoAccount."Ponto Account Id");
+                if PontoAccount."Last Error" = '' then begin
+                    ClearLastError();
+                    if not Codeunit.Run(Codeunit::"Ponto Apply Account", PontoAccount) then begin
+                        ErrorText := StrSubstNo(ApplyFailedErr, GetLastErrorText());
+                        PontoAccount.Get(PontoAccount."Ponto Account Id");
+                        PontoAccount."Last Error" := CopyStr(ErrorText, 1, MaxStrLen(PontoAccount."Last Error"));
+                        PontoAccount.Modify();
+                    end;
+                    Commit();
+                end;
             until PontoAccount.Next() = 0;
+    end;
+
+    /// <summary>
+    /// Lettert het open betalingsreconciliatiedagboek van de rekening automatisch af, zoals de actie Automatisch
+    /// toepassen. Afletteringen die de gebruiker zelf maakte of accepteerde, blijven staan. Boeken gebeurt niet.
+    /// </summary>
+    procedure ApplyAutomatically(PontoAccount: Record "Ponto Account")
+    var
+        PontoSetup: Record "Ponto Setup";
+        BankAccRec: Record "Bank Acc. Reconciliation";
+        MatchBankPmtAppl: Codeunit "Match Bank Pmt. Appl.";
+    begin
+        PontoSetup.GetRecordOnce();
+        if not PontoSetup."Apply Automatically" then
+            exit;
+        if PontoAccount."Bank Account No." = '' then
+            exit;
+        BankAccRec.SetRange("Statement Type", BankAccRec."Statement Type"::"Payment Application");
+        BankAccRec.SetRange("Bank Account No.", PontoAccount."Bank Account No.");
+        if not BankAccRec.FindLast() then
+            exit;
+        MatchBankPmtAppl.MatchNoOverwriteOfManualOrAccepted(BankAccRec);
     end;
 
     procedure ScheduleNightlyJob()

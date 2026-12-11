@@ -45,6 +45,10 @@ page 50400 "Ponto Setup"
                 {
                     ApplicationArea = All;
                 }
+                field("Apply Automatically"; Rec."Apply Automatically")
+                {
+                    ApplicationArea = All;
+                }
             }
         }
     }

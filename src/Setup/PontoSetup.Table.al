@@ -30,6 +30,12 @@ table 50400 "Ponto Setup"
             Caption = 'Last Connection Test';
             Editable = false;
         }
+        field(6; "Apply Automatically"; Boolean)
+        {
+            Caption = 'Apply Automatically';
+            ToolTip = 'After fetching, apply the transactions to open entries, like the Apply Automatically action in the payment reconciliation journal. Applications that you made or accepted yourself are kept. Posting stays manual.';
+            InitValue = true;
+        }
     }
 
     keys

@@ -13,6 +13,7 @@ permissionset 50400 "PONTO"
         codeunit "Ponto API" = X,
         codeunit "Ponto Import" = X,
         codeunit "Ponto Import Account" = X,
+        codeunit "Ponto Apply Account" = X,
         codeunit "Ponto Job" = X,
         page "Ponto Setup" = X,
         page "Ponto Accounts" = X,

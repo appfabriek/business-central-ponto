@@ -15,6 +15,9 @@ voor de werking en de installatie.
   vertaling in elk XLF-bestand, met `state="translated"`. De README en `app.json` zijn Engels.
 - **Datums** rekent de extensie om naar de tijdzone van de bank (`Bank Time Zone`, uit Ponto's
   `/financial-institutions/{id}`), via `WindowsTimeZone` in codeunit Ponto Import.
+- **Automatisch toepassen** na elk ophalen (instelling `Apply Automatically`) gebruikt Microsofts
+  `Match Bank Pmt. Appl.`.`MatchNoOverwriteOfManualOrAccepted`, in een eigen transactie (codeunit Ponto Apply
+  Account). De extensie boekt nooit.
 - **ID-bereik** 50400–50449.
 
 ## Bouwen

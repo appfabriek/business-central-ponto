@@ -165,6 +165,18 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Setup - Field API Base URL - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 3287481455 - Field 1324307835 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>After fetching, apply the transactions to open entries, like the Apply Automatically action in the payment reconciliation journal. Applications that you made or accepted yourself are kept. Posting stays manual.</source>
+          <target state="translated">Après la récupération, lettre les transactions avec les écritures ouvertes, comme l'action Lettrer automatiquement dans la feuille rapprochement bancaire. Les lettrages que vous avez faits ou acceptés vous-même sont conservés. La validation reste manuelle.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Setup - Field Apply Automatically - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3287481455 - Field 1324307835 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Apply Automatically</source>
+          <target state="translated">Lettrer automatiquement</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Setup - Field Apply Automatically - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Table 3287481455 - Field 652819368 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>The client ID of the API integration in Ponto (myponto.com, Integrations).</source>
           <target state="translated">L'ID client de l'intégration API dans Ponto (myponto.com, Intégrations).</target>
@@ -320,6 +332,12 @@
           <target state="translated">Ponto est injoignable (%1). L'option "Allow HttpClient Requests" est-elle activée pour cette extension dans Gestion des extensions ?</target>
           <note from="Developer" annotates="general" priority="2">%1 = address</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Ponto API - NamedType NoConnectionErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 610960633 - NamedType 2990316990" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The transactions were fetched, but applying them automatically failed: %1</source>
+          <target state="translated">Les transactions ont été récupérées, mais le lettrage automatique a échoué : %1</target>
+          <note from="Developer" annotates="general" priority="2">%1 = error message</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Ponto Import - NamedType ApplyFailedErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 610960633 - NamedType 3632008725" size-unit="char" translate="yes" xml:space="preserve">
           <source>First link a bank account to Ponto account %1.</source>

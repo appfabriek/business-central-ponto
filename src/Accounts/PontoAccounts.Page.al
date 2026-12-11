@@ -128,6 +128,12 @@ page 50401 "Ponto Accounts"
                         repeat
                             Total += PontoImport.ImportTransactions(PontoAccount);
                         until PontoAccount.Next() = 0;
+                    // Eerst de opgehaalde regels vastleggen; daarna afletteren, net als de nachttaak.
+                    Commit();
+                    if PontoAccount.FindSet() then
+                        repeat
+                            PontoImport.ApplyAutomatically(PontoAccount);
+                        until PontoAccount.Next() = 0;
                     CurrPage.Update(false);
                     Message(DoneMsg, Total);
                 end;
