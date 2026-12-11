@@ -1,6 +1,6 @@
 permissionset 50400 "PONTO"
 {
-    Caption = 'Ponto-bankkoppeling';
+    Caption = 'Ponto Bank Feed';
     Assignable = true;
 
     Permissions =

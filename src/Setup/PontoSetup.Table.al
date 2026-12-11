@@ -1,33 +1,33 @@
 table 50400 "Ponto Setup"
 {
-    Caption = 'Ponto-instellingen';
+    Caption = 'Ponto Setup';
     DataClassification = CustomerContent;
 
     fields
     {
         field(1; "Primary Key"; Code[10])
         {
-            Caption = 'Primaire sleutel';
+            Caption = 'Primary Key';
         }
         field(2; "Client ID"; Text[100])
         {
-            Caption = 'Client-ID';
-            ToolTip = 'De client-ID van de API-integratie in Ponto (myponto.com, Integraties).';
+            Caption = 'Client ID';
+            ToolTip = 'The client ID of the API integration in Ponto (myponto.com, Integrations).';
         }
         field(3; "API Base URL"; Text[250])
         {
-            Caption = 'API-adres';
+            Caption = 'API Address';
             InitValue = 'https://api.myponto.com';
-            ToolTip = 'Het adres van de Ponto API. Normaal https://api.myponto.com, ook voor de sandbox.';
+            ToolTip = 'The address of the Ponto API. Normally https://api.myponto.com, also for the sandbox.';
         }
         field(4; "Default Import From"; Date)
         {
-            Caption = 'Standaard ophalen vanaf';
-            ToolTip = 'Nieuwe gekoppelde rekeningen halen transacties op vanaf deze datum.';
+            Caption = 'Default Fetch From';
+            ToolTip = 'Newly linked accounts fetch transactions from this date.';
         }
         field(5; "Last Connection Test"; DateTime)
         {
-            Caption = 'Laatste verbindingstest';
+            Caption = 'Last Connection Test';
             Editable = false;
         }
     }

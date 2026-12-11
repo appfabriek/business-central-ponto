@@ -1,6 +1,6 @@
 page 50400 "Ponto Setup"
 {
-    Caption = 'Ponto-instellingen';
+    Caption = 'Ponto Setup';
     PageType = Card;
     SourceTable = "Ponto Setup";
     ApplicationArea = All;
@@ -14,7 +14,7 @@ page 50400 "Ponto Setup"
         {
             group(Connection)
             {
-                Caption = 'Verbinding';
+                Caption = 'Connection';
 
                 field("Client ID"; Rec."Client ID")
                 {
@@ -22,8 +22,8 @@ page 50400 "Ponto Setup"
                 }
                 field(SecretStatus; SecretStatusTxt)
                 {
-                    Caption = 'Client-secret';
-                    ToolTip = 'Of de client-secret is ingesteld. De waarde zelf wordt nooit getoond.';
+                    Caption = 'Client Secret';
+                    ToolTip = 'Whether the client secret is set. The value itself is never shown.';
                     ApplicationArea = All;
                     Editable = false;
                 }
@@ -34,12 +34,12 @@ page 50400 "Ponto Setup"
                 field("Last Connection Test"; Rec."Last Connection Test")
                 {
                     ApplicationArea = All;
-                    ToolTip = 'Wanneer de verbinding met Ponto voor het laatst is getest.';
+                    ToolTip = 'When the connection to Ponto was last tested.';
                 }
             }
             group(Import)
             {
-                Caption = 'Ophalen';
+                Caption = 'Fetching';
 
                 field("Default Import From"; Rec."Default Import From")
                 {
@@ -55,8 +55,8 @@ page 50400 "Ponto Setup"
         {
             action(SetSecret)
             {
-                Caption = 'Client-secret instellen';
-                ToolTip = 'Stel de client-secret van de Ponto-integratie in. Hij wordt versleuteld bewaard.';
+                Caption = 'Set Client Secret';
+                ToolTip = 'Set the client secret of the Ponto integration. It is stored encrypted.';
                 ApplicationArea = All;
                 Image = EncryptionKeys;
 
@@ -72,15 +72,15 @@ page 50400 "Ponto Setup"
             }
             action(TestConnection)
             {
-                Caption = 'Verbinding testen';
-                ToolTip = 'Vraagt een toegangstoken op bij Ponto met de client-ID en client-secret.';
+                Caption = 'Test Connection';
+                ToolTip = 'Requests an access token from Ponto with the client ID and client secret.';
                 ApplicationArea = All;
                 Image = TestDatabase;
 
                 trigger OnAction()
                 var
                     PontoApi: Codeunit "Ponto API";
-                    OkMsg: Label 'De verbinding met Ponto werkt.';
+                    OkMsg: Label 'The connection to Ponto works.';
                 begin
                     PontoApi.TestConnection();
                     Rec."Last Connection Test" := CurrentDateTime();
@@ -90,8 +90,8 @@ page 50400 "Ponto Setup"
             }
             action(RefreshAccounts)
             {
-                Caption = 'Rekeningen ophalen';
-                ToolTip = 'Haalt de rekeningen op die in Ponto gekoppeld zijn.';
+                Caption = 'Fetch Accounts';
+                ToolTip = 'Fetches the accounts that are linked in Ponto.';
                 ApplicationArea = All;
                 Image = Refresh;
 
@@ -105,8 +105,8 @@ page 50400 "Ponto Setup"
             }
             action(ScheduleJob)
             {
-                Caption = 'Nachttaak inplannen';
-                ToolTip = 'Maakt een taak in de wachtrij die elke nacht de transacties ophaalt.';
+                Caption = 'Schedule Nightly Job';
+                ToolTip = 'Creates a job queue entry that fetches the transactions every night.';
                 ApplicationArea = All;
                 Image = Calendar;
 
@@ -122,19 +122,19 @@ page 50400 "Ponto Setup"
         {
             action(Accounts)
             {
-                Caption = 'Ponto-rekeningen';
+                Caption = 'Ponto Accounts';
                 ApplicationArea = All;
                 Image = BankAccount;
                 RunObject = page "Ponto Accounts";
-                ToolTip = 'Bekijk de Ponto-rekeningen en koppel ze aan bankrekeningen.';
+                ToolTip = 'View the Ponto accounts and link them to bank accounts.';
             }
             action(Transactions)
             {
-                Caption = 'Opgehaalde transacties';
+                Caption = 'Fetched Transactions';
                 ApplicationArea = All;
                 Image = Ledger;
                 RunObject = page "Ponto Transactions";
-                ToolTip = 'Bekijk welke transacties al zijn opgehaald.';
+                ToolTip = 'View which transactions have been fetched.';
             }
         }
         area(Promoted)
@@ -157,8 +157,8 @@ page 50400 "Ponto Setup"
 
     local procedure UpdateSecretStatus()
     var
-        SetTxt: Label 'Ingesteld';
-        NotSetTxt: Label 'Niet ingesteld';
+        SetTxt: Label 'Set';
+        NotSetTxt: Label 'Not set';
     begin
         if Rec.HasClientSecret() then
             SecretStatusTxt := SetTxt

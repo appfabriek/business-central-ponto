@@ -6,10 +6,10 @@ codeunit 50401 "Ponto Import"
 
     var
         PontoApi: Codeunit "Ponto API";
-        NoBankAccountErr: Label 'Koppel eerst een bankrekening aan Ponto-rekening %1.', Comment = '%1 = IBAN';
-        NoFromDateErr: Label 'Vul eerst "Ophalen vanaf" in bij Ponto-rekening %1, of een standaarddatum in de Ponto-instellingen.', Comment = '%1 = IBAN';
+        NoBankAccountErr: Label 'First link a bank account to Ponto account %1.', Comment = '%1 = IBAN';
+        NoFromDateErr: Label 'First fill in "Fetch From" on Ponto account %1, or a default date in the Ponto setup.', Comment = '%1 = IBAN';
         MaxPagesTok: Label '200', Locked = true;
-        NetherlandsTimeZoneTok: Label 'W. Europe Standard Time', Locked = true;
+        DefaultTimeZoneTok: Label 'W. Europe Standard Time', Locked = true;
 
     procedure RefreshAccounts()
     var
@@ -43,6 +43,7 @@ codeunit 50401 "Ponto Import"
         MaxPages: Integer;
         TxDate: Date;
         Attributes: JsonObject;
+        TimeZoneId: Text;
     begin
         if PontoAccount."Bank Account No." = '' then
             Error(NoBankAccountErr, PontoAccount.IBAN);
@@ -54,6 +55,7 @@ codeunit 50401 "Ponto Import"
         if FromDate = 0D then
             Error(NoFromDateErr, PontoAccount.IBAN);
         Evaluate(MaxPages, MaxPagesTok);
+        TimeZoneId := WindowsTimeZone(PontoAccount."Bank Time Zone");
 
         // Ponto geeft de transacties van nieuw naar oud. Stop zodra een hele pagina ouder is dan de startdatum.
         NextUrl := '/accounts/' + PontoAccount."Ponto Account Id" + '/transactions?page%5Blimit%5D=100';
@@ -64,9 +66,9 @@ codeunit 50401 "Ponto Import"
                 foreach Item in Data.AsArray() do begin
                     // De velden van een transactie staan in "attributes", niet in het item zelf.
                     Attributes := GetObject(Item.AsObject(), 'attributes');
-                    TxDate := GetDate(Attributes, 'executionDate');
+                    TxDate := GetDate(Attributes, 'executionDate', TimeZoneId);
                     if TxDate = 0D then
-                        TxDate := GetDate(Attributes, 'valueDate');
+                        TxDate := GetDate(Attributes, 'valueDate', TimeZoneId);
                     if TxDate >= FromDate then begin
                         PageHadNewerItems := true;
                         if InsertTransaction(PontoAccount, Item.AsObject(), TxDate, BankAccRec) then
@@ -111,9 +113,9 @@ codeunit 50401 "Ponto Import"
     procedure ScheduleNightlyJob()
     var
         JobQueueEntry: Record "Job Queue Entry";
-        ExistsMsg: Label 'Er staat al een taak in de wachtrij voor Ponto.';
-        CreatedMsg: Label 'De taak is ingepland: elke ochtend om 06:00 worden de transacties opgehaald.';
-        DescriptionTxt: Label 'Ponto: banktransacties ophalen';
+        ExistsMsg: Label 'A job queue entry for Ponto already exists.';
+        CreatedMsg: Label 'The job is scheduled: the transactions are fetched every morning at 06:00.';
+        DescriptionTxt: Label 'Ponto: fetch bank transactions';
     begin
         JobQueueEntry.SetRange("Object Type to Run", JobQueueEntry."Object Type to Run"::Codeunit);
         JobQueueEntry.SetRange("Object ID to Run", Codeunit::"Ponto Job");
@@ -153,6 +155,8 @@ codeunit 50401 "Ponto Import"
         PontoAccount: Record "Ponto Account";
         Attributes: JsonObject;
         AccountId: Text;
+        InstitutionId: Text;
+        BankTimeZone: Text;
         IsNew: Boolean;
     begin
         AccountId := GetText(Item, 'id');
@@ -172,6 +176,16 @@ codeunit 50401 "Ponto Import"
         PontoAccount."Current Balance" := GetDecimal(Attributes, 'currentBalance');
         PontoAccount."Authorization Expires At" := GetDateTime(Attributes, 'authorizationExpirationExpectedAt');
         PontoAccount."Last Synchronized At" := GetLatestSynchronization(Item);
+
+        // De tijdzone van de bank bepaalt de boekdatum. Vraag hem alleen op bij een nieuwe of andere bank.
+        InstitutionId := GetText(GetObject(GetObject(GetObject(Item, 'relationships'), 'financialInstitution'), 'data'), 'id');
+        if (InstitutionId <> '') and
+           ((InstitutionId <> PontoAccount."Financial Institution Id") or (PontoAccount."Bank Time Zone" = ''))
+        then
+            if TryGetBankTimeZone(InstitutionId, BankTimeZone) then begin
+                PontoAccount."Financial Institution Id" := CopyStr(InstitutionId, 1, MaxStrLen(PontoAccount."Financial Institution Id"));
+                PontoAccount."Bank Time Zone" := CopyStr(BankTimeZone, 1, MaxStrLen(PontoAccount."Bank Time Zone"));
+            end;
 
         if PontoAccount."Bank Account No." = '' then
             PontoAccount."Bank Account No." := FindBankAccountByIban(PontoAccount.IBAN);
@@ -207,7 +221,7 @@ codeunit 50401 "Ponto Import"
         RecLine."Statement No." := BankAccRec."Statement No.";
         RecLine."Statement Line No." := NextLineNo(BankAccRec);
         RecLine."Transaction Date" := TxDate;
-        RecLine."Value Date" := GetDate(Attributes, 'valueDate');
+        RecLine."Value Date" := GetDate(Attributes, 'valueDate', WindowsTimeZone(PontoAccount."Bank Time Zone"));
         RecLine.Description := CopyStr(BuildDescription(Counterpart, Remittance, GetText(Attributes, 'description')), 1, MaxStrLen(RecLine.Description));
         RecLine."Related-Party Name" := CopyStr(Counterpart, 1, MaxStrLen(RecLine."Related-Party Name"));
         RecLine."Related-Party Bank Acc. No." := CopyStr(GetText(Attributes, 'counterpartReference'), 1, MaxStrLen(RecLine."Related-Party Bank Acc. No."));
@@ -299,6 +313,40 @@ codeunit 50401 "Ponto Import"
         exit('');
     end;
 
+    [TryFunction]
+    local procedure TryGetBankTimeZone(InstitutionId: Text; var BankTimeZone: Text)
+    var
+        Response: JsonObject;
+    begin
+        Response := PontoApi.GetJson('/financial-institutions/' + InstitutionId);
+        BankTimeZone := GetText(GetObject(GetObject(Response, 'data'), 'attributes'), 'timeZone');
+    end;
+
+    /// <summary>Zet een IANA-tijdzone van Ponto (Europe/Helsinki) om naar de Windows-naam die Business Central kent.</summary>
+    local procedure WindowsTimeZone(IanaName: Text): Text
+    begin
+        case IanaName of
+            'Europe/London', 'Europe/Dublin', 'Europe/Lisbon', 'Atlantic/Canary', 'Atlantic/Madeira':
+                exit('GMT Standard Time');
+            'Europe/Brussels', 'Europe/Paris', 'Europe/Madrid', 'Europe/Copenhagen':
+                exit('Romance Standard Time');
+            'Europe/Prague', 'Europe/Bratislava', 'Europe/Budapest', 'Europe/Ljubljana', 'Europe/Belgrade':
+                exit('Central Europe Standard Time');
+            'Europe/Warsaw', 'Europe/Zagreb', 'Europe/Sarajevo', 'Europe/Skopje':
+                exit('Central European Standard Time');
+            'Europe/Helsinki', 'Europe/Tallinn', 'Europe/Riga', 'Europe/Vilnius', 'Europe/Sofia', 'Europe/Kiev', 'Europe/Kyiv':
+                exit('FLE Standard Time');
+            'Europe/Bucharest', 'Europe/Athens', 'Asia/Nicosia':
+                exit('GTB Standard Time');
+            'Pacific/Noumea':
+                exit('Central Pacific Standard Time');
+            'Indian/Reunion':
+                exit('Mauritius Standard Time');
+        end;
+        // Amsterdam, Berlijn, Rome, Wenen, Stockholm, Oslo, Luxemburg, CET en onbekend: Midden-Europese tijd.
+        exit(DefaultTimeZoneTok);
+    end;
+
     local procedure NormalizeIban(Value: Text): Text
     begin
         exit(UpperCase(DelChr(Value, '=', ' .-')));
@@ -367,7 +415,7 @@ codeunit 50401 "Ponto Import"
         exit(Token.AsValue().AsDecimal());
     end;
 
-    local procedure GetDate(Json: JsonObject; Name: Text) Result: Date
+    local procedure GetDate(Json: JsonObject; Name: Text; TimeZoneId: Text) Result: Date
     var
         TimeZone: Codeunit "Time Zone";
         Value: Text;
@@ -376,8 +424,8 @@ codeunit 50401 "Ponto Import"
         Minutes: Integer;
         MsOfDay: BigInteger;
     begin
-        // Ponto geeft een tijdstip in UTC, bijvoorbeeld 2026-08-25T22:00:00.000Z voor 26 augustus in Nederland.
-        // Reken om naar Nederlandse tijd (met zomertijd) en neem dan de datum.
+        // Ponto geeft middernacht bij de bank in UTC, bijvoorbeeld 2026-08-25T22:00:00.000Z voor 26 augustus in
+        // Nederland. Reken om naar de tijdzone van de bank (met zomertijd) en neem dan de datum.
         Value := GetText(Json, Name);
         if StrLen(Value) < 10 then
             exit(0D);
@@ -393,7 +441,7 @@ codeunit 50401 "Ponto Import"
         if not Evaluate(UtcDateTime, Value, 9) then
             exit(Result);
         MsOfDay := (Hours * 60 + Minutes) * 60000;
-        MsOfDay += TimeZone.GetTimezoneOffset(UtcDateTime, NetherlandsTimeZoneTok);
+        MsOfDay += TimeZone.GetTimezoneOffset(UtcDateTime, TimeZoneId);
         if MsOfDay >= 86400000 then
             Result := Result + 1
         else

@@ -10,7 +10,11 @@ voor de werking en de installatie.
   met de gebruiker erbij en zijn echte IP-adres; anders kan Ponto de integratie blokkeren.
 - **De client-secret** staat alleen in Isolated Storage (`DataScope::Company`), als `SecretText`. Toon hem nooit,
   log hem nooit, zet hem nooit in een veld of in git. Procedures die hem raken zijn `[NonDebuggable]`.
-- **Captions zijn Nederlands.** Er is geen vertaalbestand. De README en `app.json` zijn Engels, voor gebruikers in heel Europa.
+- **Teksten zijn Engels in de broncode,** vertaald in `Translations/*.xlf`: nl-NL/BE, de-DE/AT/CH, fr-FR/BE/CH, es-ES,
+  da-DK, nb-NO en sv-SE. Voeg je een caption, tooltip of label toe, bouw dan (dat maakt de `.g.xlf`) en zet de
+  vertaling in elk XLF-bestand, met `state="translated"`. De README en `app.json` zijn Engels.
+- **Datums** rekent de extensie om naar de tijdzone van de bank (`Bank Time Zone`, uit Ponto's
+  `/financial-institutions/{id}`), via `WindowsTimeZone` in codeunit Ponto Import.
 - **ID-bereik** 50400–50449.
 
 ## Bouwen

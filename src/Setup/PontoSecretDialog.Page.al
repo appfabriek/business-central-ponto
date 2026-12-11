@@ -1,6 +1,6 @@
 page 50402 "Ponto Secret Dialog"
 {
-    Caption = 'Ponto client-secret instellen';
+    Caption = 'Set Ponto Client Secret';
     PageType = StandardDialog;
     ApplicationArea = All;
     UsageCategory = None;
@@ -11,8 +11,8 @@ page 50402 "Ponto Secret Dialog"
         {
             field(SecretField; NewSecret)
             {
-                Caption = 'Client-secret';
-                ToolTip = 'Plak de client-secret van de Ponto-integratie. Hij wordt versleuteld bewaard en daarna nooit meer getoond.';
+                Caption = 'Client Secret';
+                ToolTip = 'Paste the client secret of the Ponto integration. It is stored encrypted and never shown again.';
                 ExtendedDatatype = Masked;
                 ApplicationArea = All;
             }

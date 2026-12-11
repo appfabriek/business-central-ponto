@@ -2,7 +2,7 @@
   "id": "5aaa98aa-dc9f-4be3-8f27-358afcbf533c",
   "name": "Ponto Bank Feed for Business Central",
   "publisher": "Appfabriek",
-  "version": "1.1.0.0",
+  "version": "1.3.0.0",
   "brief": "Free, open-source bank feed: imports transactions from European banks via Ponto (PSD2) into the Payment Reconciliation Journal.",
   "description": "Connects Business Central directly to the Ponto API (api.myponto.com), an open banking provider for 1,800+ European banks. Fetches accounts, balances and transactions into the standard Payment Reconciliation Journal, with a nightly job. Read-only, no middleware server. The extension is free (MIT); Ponto charges per linked bank account.",
   "privacyStatement": "https://github.com/appfabriek/business-central-ponto#security--privacy",
@@ -19,7 +19,7 @@
   "idRanges": [
     { "from": 50400, "to": 50449 }
   ],
-  "features": ["NoImplicitWith"],
+  "features": ["NoImplicitWith", "TranslationFile"],
   "resourceExposurePolicy": {
     "allowDebugging": true,
     "allowDownloadingSource": true,

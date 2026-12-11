@@ -1,0 +1,705 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
+  <file datatype="xml" source-language="en-US" target-language="da-DK" original="Ponto Bank Feed for Business Central">
+    <body>
+      <group id="body">
+        <trans-unit id="Table 3267360037 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ponto Account</source>
+          <target state="translated">Ponto-konto</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Account - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3267360037 - Field 307541386 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>When the consent at the bank expires. Renew it in time in Ponto (myponto.com).</source>
+          <target state="translated">Hvornår samtykket i banken udløber. Forny det i tide i Ponto (myponto.com).</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Account - Field Authorization Expires At - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3267360037 - Field 307541386 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Consent Expires</source>
+          <target state="translated">Samtykke udløber</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Account - Field Authorization Expires At - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3267360037 - Field 4248640148 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The bank account in Business Central that receives the transactions of this account.</source>
+          <target state="translated">Bankkontoen i Business Central, der modtager transaktionerne fra denne konto.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Account - Field Bank Account No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3267360037 - Field 4248640148 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Bank Account</source>
+          <target state="translated">Bankkonto</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Account - Field Bank Account No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3267360037 - Field 456141407 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The time zone of the bank according to Ponto, for example Europe/Amsterdam. Business Central uses it to determine the booking date of a transaction. Empty means Central European Time.</source>
+          <target state="translated">Bankens tidszone ifølge Ponto, f.eks. Europe/Amsterdam. Business Central bruger den til at bestemme en transaktions bogføringsdato. Tom betyder centraleuropæisk tid.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Account - Field Bank Time Zone - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3267360037 - Field 456141407 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Bank Time Zone</source>
+          <target state="translated">Bankens tidszone</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Account - Field Bank Time Zone - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3267360037 - Field 4198939294 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Currency</source>
+          <target state="translated">Valuta</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Account - Field Currency Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3267360037 - Field 2850554041 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Bank Balance</source>
+          <target state="translated">Saldo ifølge bank</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Account - Field Current Balance - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3267360037 - Field 3461834954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <target state="translated">Beskrivelse</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Account - Field Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3267360037 - Field 2891538263 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Only active accounts are fetched by the nightly job.</source>
+          <target state="translated">Den natlige opgave henter kun aktive konti.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Account - Field Enabled - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3267360037 - Field 2891538263 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Active</source>
+          <target state="translated">Aktiv</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Account - Field Enabled - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3267360037 - Field 74730476 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The ID of the bank in Ponto.</source>
+          <target state="translated">Bankens id i Ponto.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Account - Field Financial Institution Id - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3267360037 - Field 74730476 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ponto Bank ID</source>
+          <target state="translated">Ponto-bank-id</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Account - Field Financial Institution Id - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3267360037 - Field 2149121593 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Account Holder</source>
+          <target state="translated">Kontohaver</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Account - Field Holder Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3267360037 - Field 1176583840 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>IBAN</source>
+          <target state="translated">IBAN</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Account - Field IBAN - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3267360037 - Field 1243547105 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Transactions with a booking date before this date are not fetched.</source>
+          <target state="translated">Transaktioner med en bogføringsdato før denne dato hentes ikke.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Account - Field Import From Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3267360037 - Field 1243547105 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fetch From</source>
+          <target state="translated">Hent fra</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Account - Field Import From Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3267360037 - Field 401751910 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Last Error</source>
+          <target state="translated">Seneste fejl</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Account - Field Last Error - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3267360037 - Field 3615608054 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Last Fetched</source>
+          <target state="translated">Senest hentet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Account - Field Last Import At - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3267360037 - Field 2964943936 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Last Fetch Count</source>
+          <target state="translated">Antal ved seneste hentning</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Account - Field Last Import Count - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3267360037 - Field 645862331 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>When Ponto last retrieved the account from the bank.</source>
+          <target state="translated">Hvornår Ponto senest hentede kontoen fra banken.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Account - Field Last Synchronized At - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3267360037 - Field 645862331 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Last Updated by Ponto</source>
+          <target state="translated">Senest opdateret af Ponto</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Account - Field Last Synchronized At - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3267360037 - Field 1396791658 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ponto ID</source>
+          <target state="translated">Ponto-id</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Account - Field Ponto Account Id - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3287481455 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ponto Setup</source>
+          <target state="translated">Ponto-opsætning</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Setup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3287481455 - Field 869913466 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The address of the Ponto API. Normally https://api.myponto.com, also for the sandbox.</source>
+          <target state="translated">Adressen på Ponto-API'et. Normalt https://api.myponto.com, også for sandkassen.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Setup - Field API Base URL - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3287481455 - Field 869913466 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>API Address</source>
+          <target state="translated">API-adresse</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Setup - Field API Base URL - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3287481455 - Field 652819368 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The client ID of the API integration in Ponto (myponto.com, Integrations).</source>
+          <target state="translated">Klient-id'et for API-integrationen i Ponto (myponto.com, Integrationer).</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Setup - Field Client ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3287481455 - Field 652819368 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Client ID</source>
+          <target state="translated">Klient-id</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Setup - Field Client ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3287481455 - Field 3518376612 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Newly linked accounts fetch transactions from this date.</source>
+          <target state="translated">Nyligt tilknyttede konti henter transaktioner fra denne dato.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Setup - Field Default Import From - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3287481455 - Field 3518376612 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Default Fetch From</source>
+          <target state="translated">Standard hent fra</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Setup - Field Default Import From - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3287481455 - Field 3623135238 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Last Connection Test</source>
+          <target state="translated">Seneste forbindelsestest</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Setup - Field Last Connection Test - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3287481455 - Field 1663593181 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Primary Key</source>
+          <target state="translated">Primærnøgle</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Setup - Field Primary Key - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2028690330 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ponto Transaction</source>
+          <target state="translated">Ponto-transaktion</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Transaction - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2028690330 - Field 636392376 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Amount</source>
+          <target state="translated">Beløb</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Transaction - Field Amount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2028690330 - Field 4248640148 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Bank Account</source>
+          <target state="translated">Bankkonto</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Transaction - Field Bank Account No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2028690330 - Field 1120714289 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Counterparty Account</source>
+          <target state="translated">Modpartens konto</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Transaction - Field Counterpart IBAN - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2028690330 - Field 632499072 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Counterparty</source>
+          <target state="translated">Modpart</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Transaction - Field Counterpart Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2028690330 - Field 4198939294 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Currency</source>
+          <target state="translated">Valuta</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Transaction - Field Currency Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2028690330 - Field 3461834954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Bank Description</source>
+          <target state="translated">Bankbeskrivelse</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Transaction - Field Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2028690330 - Field 2774594922 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>End-to-End ID</source>
+          <target state="translated">End-to-end-id</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Transaction - Field End-to-End Id - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2028690330 - Field 3885174786 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Booking Date</source>
+          <target state="translated">Bogføringsdato</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Transaction - Field Execution Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2028690330 - Field 2930369187 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fetched At</source>
+          <target state="translated">Hentet den</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Transaction - Field Imported At - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2028690330 - Field 1396791658 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ponto Account</source>
+          <target state="translated">Ponto-konto</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Transaction - Field Ponto Account Id - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2028690330 - Field 1354888349 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ponto ID</source>
+          <target state="translated">Ponto-id</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Transaction - Field Ponto Transaction Id - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2028690330 - Field 4098787586 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <target state="translated">Beskrivelse</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Transaction - Field Remittance Information - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2028690330 - Field 3261388566 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Remittance Type</source>
+          <target state="translated">Type af betalingstekst</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Transaction - Field Remittance Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2028690330 - Field 2175495992 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Statement Line No.</source>
+          <target state="translated">Kontoudtogslinjenr.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Transaction - Field Statement Line No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2028690330 - Field 2170220406 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Statement No.</source>
+          <target state="translated">Kontoudtogsnr.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Transaction - Field Statement No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2028690330 - Field 3744428873 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Value Date</source>
+          <target state="translated">Valørdato</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Ponto Transaction - Field Value Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2975209046 - NamedType 156397543" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ponto returned an error (%1) for %2: %3</source>
+          <target state="translated">Ponto returnerede en fejl (%1) for %2: %3</target>
+          <note from="Developer" annotates="general" priority="2">%1 = HTTP status, %2 = address, %3 = error message</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Ponto API - NamedType HttpErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2975209046 - NamedType 4090211762" size-unit="char" translate="yes" xml:space="preserve">
+          <source>First fill in the client ID and the client secret on the Ponto Setup page.</source>
+          <target state="translated">Udfyld først klient-id'et og klienthemmeligheden på siden Ponto-opsætning.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Ponto API - NamedType MissingSetupErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2975209046 - NamedType 128301118" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ponto cannot be reached (%1). Is "Allow HttpClient Requests" turned on for this extension in Extension Management?</source>
+          <target state="translated">Ponto kan ikke kontaktes (%1). Er "Allow HttpClient Requests" slået til for denne udvidelse i Udvidelsesstyring?</target>
+          <note from="Developer" annotates="general" priority="2">%1 = address</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Ponto API - NamedType NoConnectionErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 610960633 - NamedType 3632008725" size-unit="char" translate="yes" xml:space="preserve">
+          <source>First link a bank account to Ponto account %1.</source>
+          <target state="translated">Knyt først en bankkonto til Ponto-konto %1.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = IBAN</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Ponto Import - NamedType NoBankAccountErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 610960633 - NamedType 2849069274" size-unit="char" translate="yes" xml:space="preserve">
+          <source>First fill in "Fetch From" on Ponto account %1, or a default date in the Ponto setup.</source>
+          <target state="translated">Udfyld først "Hent fra" på Ponto-konto %1, eller en standarddato i Ponto-opsætningen.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = IBAN</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Ponto Import - NamedType NoFromDateErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 610960633 - Method 3938089557 - NamedType 3242665987" size-unit="char" translate="yes" xml:space="preserve">
+          <source>A job queue entry for Ponto already exists.</source>
+          <target state="translated">Der findes allerede en opgavekøpost for Ponto.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Ponto Import - Method ScheduleNightlyJob - NamedType ExistsMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 610960633 - Method 3938089557 - NamedType 976028651" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The job is scheduled: the transactions are fetched every morning at 06:00.</source>
+          <target state="translated">Opgaven er planlagt: transaktionerne hentes hver morgen kl. 06:00.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Ponto Import - Method ScheduleNightlyJob - NamedType CreatedMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 610960633 - Method 3938089557 - NamedType 1427565258" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ponto: fetch bank transactions</source>
+          <target state="translated">Ponto: hent banktransaktioner</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Ponto Import - Method ScheduleNightlyJob - NamedType DescriptionTxt</note>
+        </trans-unit>
+        <trans-unit id="Page 3830456796 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ponto Accounts</source>
+          <target state="translated">Ponto-konti</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Accounts - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3830456796 - Control 2850554041 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The balance according to the bank, at Ponto's last update.</source>
+          <target state="translated">Saldoen ifølge banken ved Pontos seneste opdatering.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Accounts - Control Current Balance - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3830456796 - Control 3461834954 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The description of the account in Ponto.</source>
+          <target state="translated">Kontoens beskrivelse i Ponto.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Accounts - Control Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3830456796 - Control 2149121593 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The name of the account holder.</source>
+          <target state="translated">Kontohaverens navn.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Accounts - Control Holder Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3830456796 - Control 1176583840 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The IBAN of the account.</source>
+          <target state="translated">Kontoens IBAN.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Accounts - Control IBAN - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3830456796 - Control 401751910 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The error of the last fetch, if there was one.</source>
+          <target state="translated">Fejlen ved seneste hentning, hvis der var en.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Accounts - Control Last Error - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3830456796 - Control 3615608054 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>When Business Central last fetched the transactions.</source>
+          <target state="translated">Hvornår Business Central senest hentede transaktionerne.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Accounts - Control Last Import At - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3830456796 - Control 2964943936 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>How many new transactions were fetched last time.</source>
+          <target state="translated">Hvor mange nye transaktioner der blev hentet sidste gang.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Accounts - Control Last Import Count - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3830456796 - Control 1396791658 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The ID of the account in Ponto.</source>
+          <target state="translated">Kontoens id i Ponto.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Accounts - Control Ponto Account Id - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3830456796 - Action 1514883969 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open the Ponto setup.</source>
+          <target state="translated">Åbn Ponto-opsætningen.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Accounts - Action Setup - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3830456796 - Action 1514883969 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ponto Setup</source>
+          <target state="translated">Ponto-opsætning</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Accounts - Action Setup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3830456796 - Action 2099597673 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>View which transactions of this account have been fetched.</source>
+          <target state="translated">Vis, hvilke transaktioner for denne konto der er hentet.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Accounts - Action Transactions - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3830456796 - Action 2099597673 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fetched Transactions</source>
+          <target state="translated">Hentede transaktioner</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Accounts - Action Transactions - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3830456796 - Action 167758902 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fetches the new transactions of the selected accounts into the payment reconciliation journal.</source>
+          <target state="translated">Henter de nye transaktioner for de valgte konti til betalingsudligningskladden.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Accounts - Action ImportTransactions - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3830456796 - Action 167758902 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fetch Transactions</source>
+          <target state="translated">Hent transaktioner</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Accounts - Action ImportTransactions - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3830456796 - Action 167758902 - Method 1377591017 - NamedType 4288424883" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 new transactions fetched.</source>
+          <target state="translated">%1 nye transaktioner hentet.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = number</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Accounts - Action ImportTransactions - Method OnAction - NamedType DoneMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 3830456796 - Action 1051510826 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open the payment reconciliation journals to apply and post the fetched transactions.</source>
+          <target state="translated">Åbn betalingsudligningskladderne for at udligne og bogføre de hentede transaktioner.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Accounts - Action OpenJournals - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3830456796 - Action 1051510826 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Payment Reconciliation Journals</source>
+          <target state="translated">Betalingsudligningskladder</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Accounts - Action OpenJournals - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3830456796 - Action 3665363473 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fetches the accounts, balances and consent expiry dates from Ponto.</source>
+          <target state="translated">Henter konti, saldi og udløbsdatoer for samtykke fra Ponto.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Accounts - Action RefreshAccounts - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3830456796 - Action 3665363473 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fetch Accounts</source>
+          <target state="translated">Hent konti</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Accounts - Action RefreshAccounts - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1579580088 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Set Ponto Client Secret</source>
+          <target state="translated">Angiv Ponto-klienthemmelighed</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Secret Dialog - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1579580088 - Control 1697509288 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Paste the client secret of the Ponto integration. It is stored encrypted and never shown again.</source>
+          <target state="translated">Indsæt klienthemmeligheden for Ponto-integrationen. Den gemmes krypteret og vises aldrig igen.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Secret Dialog - Control SecretField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1579580088 - Control 1697509288 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Client Secret</source>
+          <target state="translated">Klienthemmelighed</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Secret Dialog - Control SecretField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3287481455 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ponto Setup</source>
+          <target state="translated">Ponto-opsætning</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Setup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3287481455 - Method 554211349 - NamedType 2360824438" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Set</source>
+          <target state="translated">Angivet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Setup - Method UpdateSecretStatus - NamedType SetTxt</note>
+        </trans-unit>
+        <trans-unit id="Page 3287481455 - Method 554211349 - NamedType 843843993" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Not set</source>
+          <target state="translated">Ikke angivet</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Setup - Method UpdateSecretStatus - NamedType NotSetTxt</note>
+        </trans-unit>
+        <trans-unit id="Page 3287481455 - Control 1735060826 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Connection</source>
+          <target state="translated">Forbindelse</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Setup - Control Connection - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3287481455 - Control 3623135238 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>When the connection to Ponto was last tested.</source>
+          <target state="translated">Hvornår forbindelsen til Ponto senest blev testet.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Setup - Control Last Connection Test - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3287481455 - Control 1411325398 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Whether the client secret is set. The value itself is never shown.</source>
+          <target state="translated">Om klienthemmeligheden er angivet. Selve værdien vises aldrig.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Setup - Control SecretStatus - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3287481455 - Control 1411325398 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Client Secret</source>
+          <target state="translated">Klienthemmelighed</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Setup - Control SecretStatus - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3287481455 - Control 3201496503 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fetching</source>
+          <target state="translated">Hentning</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Setup - Control Import - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3287481455 - Action 2389485278 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>View the Ponto accounts and link them to bank accounts.</source>
+          <target state="translated">Vis Ponto-kontiene, og knyt dem til bankkonti.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Setup - Action Accounts - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3287481455 - Action 2389485278 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ponto Accounts</source>
+          <target state="translated">Ponto-konti</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Setup - Action Accounts - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3287481455 - Action 2099597673 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>View which transactions have been fetched.</source>
+          <target state="translated">Vis, hvilke transaktioner der er hentet.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Setup - Action Transactions - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3287481455 - Action 2099597673 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fetched Transactions</source>
+          <target state="translated">Hentede transaktioner</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Setup - Action Transactions - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3287481455 - Action 3665363473 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fetches the accounts that are linked in Ponto.</source>
+          <target state="translated">Henter de konti, der er tilknyttet i Ponto.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Setup - Action RefreshAccounts - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3287481455 - Action 3665363473 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fetch Accounts</source>
+          <target state="translated">Hent konti</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Setup - Action RefreshAccounts - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3287481455 - Action 3552335430 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Creates a job queue entry that fetches the transactions every night.</source>
+          <target state="translated">Opretter en opgavekøpost, der henter transaktionerne hver nat.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Setup - Action ScheduleJob - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3287481455 - Action 3552335430 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Schedule Nightly Job</source>
+          <target state="translated">Planlæg natlig opgave</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Setup - Action ScheduleJob - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3287481455 - Action 1175953560 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Set the client secret of the Ponto integration. It is stored encrypted.</source>
+          <target state="translated">Angiv klienthemmeligheden for Ponto-integrationen. Den gemmes krypteret.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Setup - Action SetSecret - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3287481455 - Action 1175953560 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Set Client Secret</source>
+          <target state="translated">Angiv klienthemmelighed</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Setup - Action SetSecret - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3287481455 - Action 4263468516 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Requests an access token from Ponto with the client ID and client secret.</source>
+          <target state="translated">Anmoder Ponto om et adgangstoken med klient-id'et og klienthemmeligheden.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Setup - Action TestConnection - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3287481455 - Action 4263468516 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Test Connection</source>
+          <target state="translated">Test forbindelse</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Setup - Action TestConnection - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3287481455 - Action 4263468516 - Method 1377591017 - NamedType 1007908279" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The connection to Ponto works.</source>
+          <target state="translated">Forbindelsen til Ponto fungerer.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Setup - Action TestConnection - Method OnAction - NamedType OkMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 3928310311 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fetched Ponto Transactions</source>
+          <target state="translated">Hentede Ponto-transaktioner</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Transactions - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3928310311 - Control 636392376 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The amount. Negative means debited.</source>
+          <target state="translated">Beløbet. Negativt betyder debiteret.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Transactions - Control Amount - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3928310311 - Control 4248640148 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The bank account in Business Central.</source>
+          <target state="translated">Bankkontoen i Business Central.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Transactions - Control Bank Account No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3928310311 - Control 1120714289 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The account of the counterparty.</source>
+          <target state="translated">Modpartens konto.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Transactions - Control Counterpart IBAN - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3928310311 - Control 632499072 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The name of the counterparty.</source>
+          <target state="translated">Modpartens navn.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Transactions - Control Counterpart Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3928310311 - Control 3461834954 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The description from the bank.</source>
+          <target state="translated">Beskrivelsen fra banken.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Transactions - Control Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3928310311 - Control 2774594922 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The end-to-end ID of the payment.</source>
+          <target state="translated">Betalingens end-to-end-id.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Transactions - Control End-to-End Id - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3928310311 - Control 3885174786 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The booking date at the bank.</source>
+          <target state="translated">Bogføringsdatoen i banken.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Transactions - Control Execution Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3928310311 - Control 2930369187 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>When the transaction was fetched.</source>
+          <target state="translated">Hvornår transaktionen blev hentet.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Transactions - Control Imported At - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3928310311 - Control 1354888349 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The ID of the transaction in Ponto.</source>
+          <target state="translated">Transaktionens id i Ponto.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Transactions - Control Ponto Transaction Id - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3928310311 - Control 4098787586 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The remittance information or payment reference.</source>
+          <target state="translated">Betalingsteksten eller betalingsreferencen.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Transactions - Control Remittance Information - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3928310311 - Control 2170220406 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The payment reconciliation journal that the transaction was added to.</source>
+          <target state="translated">Den betalingsudligningskladde, som transaktionen blev tilføjet til.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Transactions - Control Statement No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3928310311 - Control 3744428873 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The value date.</source>
+          <target state="translated">Valørdatoen.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ponto Transactions - Control Value Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PermissionSet 2101110382 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ponto Bank Feed</source>
+          <target state="translated">Ponto-bankfeed</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PermissionSet PONTO - Property Caption</note>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>

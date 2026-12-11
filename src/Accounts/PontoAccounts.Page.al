@@ -1,6 +1,6 @@
 page 50401 "Ponto Accounts"
 {
-    Caption = 'Ponto-rekeningen';
+    Caption = 'Ponto Accounts';
     PageType = List;
     SourceTable = "Ponto Account";
     ApplicationArea = All;
@@ -16,12 +16,12 @@ page 50401 "Ponto Accounts"
                 field(IBAN; Rec.IBAN)
                 {
                     ApplicationArea = All;
-                    ToolTip = 'Het IBAN van de rekening.';
+                    ToolTip = 'The IBAN of the account.';
                 }
                 field(Description; Rec.Description)
                 {
                     ApplicationArea = All;
-                    ToolTip = 'De omschrijving van de rekening in Ponto.';
+                    ToolTip = 'The description of the account in Ponto.';
                 }
                 field("Bank Account No."; Rec."Bank Account No.")
                 {
@@ -38,7 +38,7 @@ page 50401 "Ponto Accounts"
                 field("Current Balance"; Rec."Current Balance")
                 {
                     ApplicationArea = All;
-                    ToolTip = 'Het saldo volgens de bank, bij de laatste update door Ponto.';
+                    ToolTip = 'The balance according to the bank, at Ponto''s last update.';
                 }
                 field("Authorization Expires At"; Rec."Authorization Expires At")
                 {
@@ -49,32 +49,41 @@ page 50401 "Ponto Accounts"
                 {
                     ApplicationArea = All;
                 }
+                field("Bank Time Zone"; Rec."Bank Time Zone")
+                {
+                    ApplicationArea = All;
+                }
                 field("Last Import At"; Rec."Last Import At")
                 {
                     ApplicationArea = All;
-                    ToolTip = 'Wanneer Business Central de transacties voor het laatst heeft opgehaald.';
+                    ToolTip = 'When Business Central last fetched the transactions.';
                 }
                 field("Last Import Count"; Rec."Last Import Count")
                 {
                     ApplicationArea = All;
-                    ToolTip = 'Hoeveel nieuwe transacties de laatste keer zijn opgehaald.';
+                    ToolTip = 'How many new transactions were fetched last time.';
                 }
                 field("Last Error"; Rec."Last Error")
                 {
                     ApplicationArea = All;
-                    ToolTip = 'De fout van de laatste keer ophalen, als die er was.';
+                    ToolTip = 'The error of the last fetch, if there was one.';
                     Style = Unfavorable;
                 }
                 field("Holder Name"; Rec."Holder Name")
                 {
                     ApplicationArea = All;
-                    ToolTip = 'De naam van de rekeninghouder.';
+                    ToolTip = 'The name of the account holder.';
+                    Visible = false;
+                }
+                field("Financial Institution Id"; Rec."Financial Institution Id")
+                {
+                    ApplicationArea = All;
                     Visible = false;
                 }
                 field("Ponto Account Id"; Rec."Ponto Account Id")
                 {
                     ApplicationArea = All;
-                    ToolTip = 'De ID van de rekening in Ponto.';
+                    ToolTip = 'The ID of the account in Ponto.';
                     Visible = false;
                 }
             }
@@ -87,8 +96,8 @@ page 50401 "Ponto Accounts"
         {
             action(RefreshAccounts)
             {
-                Caption = 'Rekeningen ophalen';
-                ToolTip = 'Haalt de rekeningen, saldi en vervaldatums van de toestemming op bij Ponto.';
+                Caption = 'Fetch Accounts';
+                ToolTip = 'Fetches the accounts, balances and consent expiry dates from Ponto.';
                 ApplicationArea = All;
                 Image = Refresh;
 
@@ -102,8 +111,8 @@ page 50401 "Ponto Accounts"
             }
             action(ImportTransactions)
             {
-                Caption = 'Transacties ophalen';
-                ToolTip = 'Haalt de nieuwe transacties van de geselecteerde rekeningen op naar het betalingsreconciliatiedagboek.';
+                Caption = 'Fetch Transactions';
+                ToolTip = 'Fetches the new transactions of the selected accounts into the payment reconciliation journal.';
                 ApplicationArea = All;
                 Image = Import;
 
@@ -112,7 +121,7 @@ page 50401 "Ponto Accounts"
                     PontoAccount: Record "Ponto Account";
                     PontoImport: Codeunit "Ponto Import";
                     Total: Integer;
-                    DoneMsg: Label '%1 nieuwe transacties opgehaald.', Comment = '%1 = aantal';
+                    DoneMsg: Label '%1 new transactions fetched.', Comment = '%1 = number';
                 begin
                     CurrPage.SetSelectionFilter(PontoAccount);
                     if PontoAccount.FindSet(true) then
@@ -125,8 +134,8 @@ page 50401 "Ponto Accounts"
             }
             action(OpenJournals)
             {
-                Caption = 'Betalingsreconciliatiedagboeken';
-                ToolTip = 'Open de betalingsreconciliatiedagboeken om de opgehaalde transacties te verwerken en te boeken.';
+                Caption = 'Payment Reconciliation Journals';
+                ToolTip = 'Open the payment reconciliation journals to apply and post the fetched transactions.';
                 ApplicationArea = All;
                 Image = PaymentJournal;
                 RunObject = page "Pmt. Reconciliation Journals";
@@ -136,20 +145,20 @@ page 50401 "Ponto Accounts"
         {
             action(Transactions)
             {
-                Caption = 'Opgehaalde transacties';
+                Caption = 'Fetched Transactions';
                 ApplicationArea = All;
                 Image = Ledger;
                 RunObject = page "Ponto Transactions";
                 RunPageLink = "Ponto Account Id" = field("Ponto Account Id");
-                ToolTip = 'Bekijk welke transacties van deze rekening al zijn opgehaald.';
+                ToolTip = 'View which transactions of this account have been fetched.';
             }
             action(Setup)
             {
-                Caption = 'Ponto-instellingen';
+                Caption = 'Ponto Setup';
                 ApplicationArea = All;
                 Image = Setup;
                 RunObject = page "Ponto Setup";
-                ToolTip = 'Open de Ponto-instellingen.';
+                ToolTip = 'Open the Ponto setup.';
             }
         }
         area(Promoted)

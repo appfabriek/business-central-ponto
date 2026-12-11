@@ -1,6 +1,6 @@
 page 50403 "Ponto Transactions"
 {
-    Caption = 'Opgehaalde Ponto-transacties';
+    Caption = 'Fetched Ponto Transactions';
     PageType = List;
     SourceTable = "Ponto Transaction";
     SourceTableView = sorting("Ponto Account Id", "Execution Date") order(descending);
@@ -17,64 +17,64 @@ page 50403 "Ponto Transactions"
                 field("Execution Date"; Rec."Execution Date")
                 {
                     ApplicationArea = All;
-                    ToolTip = 'De boekdatum bij de bank.';
+                    ToolTip = 'The booking date at the bank.';
                 }
                 field("Value Date"; Rec."Value Date")
                 {
                     ApplicationArea = All;
-                    ToolTip = 'De valutadatum.';
+                    ToolTip = 'The value date.';
                 }
                 field(Amount; Rec.Amount)
                 {
                     ApplicationArea = All;
-                    ToolTip = 'Het bedrag. Negatief is afgeschreven.';
+                    ToolTip = 'The amount. Negative means debited.';
                 }
                 field("Counterpart Name"; Rec."Counterpart Name")
                 {
                     ApplicationArea = All;
-                    ToolTip = 'De naam van de tegenpartij.';
+                    ToolTip = 'The name of the counterparty.';
                 }
                 field("Counterpart IBAN"; Rec."Counterpart IBAN")
                 {
                     ApplicationArea = All;
-                    ToolTip = 'De rekening van de tegenpartij.';
+                    ToolTip = 'The account of the counterparty.';
                 }
                 field("Remittance Information"; Rec."Remittance Information")
                 {
                     ApplicationArea = All;
-                    ToolTip = 'De omschrijving of het betalingskenmerk.';
+                    ToolTip = 'The remittance information or payment reference.';
                 }
                 field("Bank Account No."; Rec."Bank Account No.")
                 {
                     ApplicationArea = All;
-                    ToolTip = 'De bankrekening in Business Central.';
+                    ToolTip = 'The bank account in Business Central.';
                 }
                 field("Statement No."; Rec."Statement No.")
                 {
                     ApplicationArea = All;
-                    ToolTip = 'Het betalingsreconciliatiedagboek waar de transactie in is gezet.';
+                    ToolTip = 'The payment reconciliation journal that the transaction was added to.';
                 }
                 field("Imported At"; Rec."Imported At")
                 {
                     ApplicationArea = All;
-                    ToolTip = 'Wanneer de transactie is opgehaald.';
+                    ToolTip = 'When the transaction was fetched.';
                 }
                 field(Description; Rec.Description)
                 {
                     ApplicationArea = All;
-                    ToolTip = 'De beschrijving van de bank.';
+                    ToolTip = 'The description from the bank.';
                     Visible = false;
                 }
                 field("End-to-End Id"; Rec."End-to-End Id")
                 {
                     ApplicationArea = All;
-                    ToolTip = 'De end-to-end-ID van de betaling.';
+                    ToolTip = 'The end-to-end ID of the payment.';
                     Visible = false;
                 }
                 field("Ponto Transaction Id"; Rec."Ponto Transaction Id")
                 {
                     ApplicationArea = All;
-                    ToolTip = 'De ID van de transactie in Ponto.';
+                    ToolTip = 'The ID of the transaction in Ponto.';
                     Visible = false;
                 }
             }

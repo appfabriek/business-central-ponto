@@ -15,12 +15,15 @@ month ([Costs](#costs)).
 
 | Language | Summary |
 |---|---|
-| **Nederlands** (NL, BE) | **Gratis bankkoppeling voor Business Central** (open source). Haalt banktransacties via Ponto (PSD2) automatisch op in het *dagboek betalingsreconciliatie*, bijvoorbeeld van Rabobank, ING, ABN AMRO, Knab, KBC en Belfius. De extensie is gratis; Ponto kost ca. €4 excl. btw per rekening per maand. Schermen in het Nederlands. |
-| **English** | **Free bank feed for Business Central** (open source). Imports bank transactions via Ponto (PSD2) into the *Payment Reconciliation Journal*. The extension is free; Ponto charges about €4 excl. VAT per account per month. UI currently in Dutch only. |
-| **Deutsch** (DE, AT, LU) | **Kostenlose Bankanbindung für Business Central** (Open Source). Ruft Kontoumsätze über Ponto (PSD2) automatisch in das *Zahlungsabstimmungs-Buch.-Blatt* ab, z. B. von Sparkassen. Die Erweiterung ist kostenlos; Ponto kostet ca. 4 € zzgl. MwSt. pro Konto und Monat. Oberfläche derzeit nur auf Niederländisch. |
-| **Français** (FR, BE, LU) | **Connexion bancaire gratuite pour Business Central** (open source). Importe automatiquement les transactions bancaires via Ponto (DSP2/PSD2) dans la *feuille rapprochement bancaire*. L'extension est gratuite ; Ponto coûte environ 4 € HT par compte et par mois. Interface en néerlandais pour l'instant. |
-| **Italiano** (IT) | **Collegamento bancario gratuito per Business Central** (open source). Importa automaticamente i movimenti bancari tramite Ponto (PSD2) nella *registrazione riconciliazione pagamenti*. L'estensione è gratuita; Ponto costa circa 4 € + IVA per conto al mese. Interfaccia per ora solo in olandese. |
-| **Español** (ES) | **Conexión bancaria gratuita para Business Central** (código abierto). Importa automáticamente los movimientos bancarios mediante Ponto (DSP2/PSD2) en el *diario de conciliación de pagos*. La extensión es gratuita; Ponto cuesta unos 4 € + IVA por cuenta y mes. Interfaz por ahora solo en neerlandés. |
+| **Nederlands** (NL, BE) | **Gratis bankkoppeling voor Business Central** (open source). Haalt banktransacties via Ponto (PSD2) automatisch op in het *dagboek betalingsreconciliatie*, bijvoorbeeld van Rabobank, ING, ABN AMRO, Knab, KBC en Belfius. De extensie is gratis; Ponto kost ca. €4 excl. btw per rekening per maand. Schermen in het Nederlands, Engels, Duits, Frans, Spaans, Deens, Noors en Zweeds. |
+| **English** | **Free bank feed for Business Central** (open source). Imports bank transactions via Ponto (PSD2) into the *Payment Reconciliation Journal*. The extension is free; Ponto charges about €4 excl. VAT per account per month. UI in English, Dutch, German, French, Spanish, Danish, Norwegian and Swedish. |
+| **Deutsch** (DE, AT, LU) | **Kostenlose Bankanbindung für Business Central** (Open Source). Ruft Kontoumsätze über Ponto (PSD2) automatisch in das *Zahlungsabstimmungs-Buch.-Blatt* ab, z. B. von Sparkassen. Die Erweiterung ist kostenlos; Ponto kostet ca. 4 € zzgl. MwSt. pro Konto und Monat. Oberfläche auf Deutsch, Englisch, Niederländisch, Französisch, Spanisch, Dänisch, Norwegisch und Schwedisch. |
+| **Français** (FR, BE, LU) | **Connexion bancaire gratuite pour Business Central** (open source). Importe automatiquement les transactions bancaires via Ponto (DSP2/PSD2) dans la *feuille rapprochement bancaire*. L'extension est gratuite ; Ponto coûte environ 4 € HT par compte et par mois. Interface en français, anglais, néerlandais, allemand, espagnol, danois, norvégien et suédois. |
+| **Italiano** (IT) | **Collegamento bancario gratuito per Business Central** (open source). Importa automaticamente i movimenti bancari tramite Ponto (PSD2) nella *registrazione riconciliazione pagamenti*. L'estensione è gratuita; Ponto costa circa 4 € + IVA per conto al mese. Interfaccia in inglese, olandese, tedesco, francese, spagnolo, danese, norvegese e svedese (italiano non ancora). |
+| **Español** (ES) | **Conexión bancaria gratuita para Business Central** (código abierto). Importa automáticamente los movimientos bancarios mediante Ponto (DSP2/PSD2) en el *diario de conciliación de pagos*. La extensión es gratuita; Ponto cuesta unos 4 € + IVA por cuenta y mes. Interfaz en español, inglés, neerlandés, alemán, francés, danés, noruego y sueco. |
+| **Dansk** (DK) | **Gratis bankintegration til Business Central** (open source). Henter banktransaktioner via Ponto (PSD2) automatisk ind i *betalingsudligningskladden*. Udvidelsen er gratis; Ponto koster ca. 4 € ekskl. moms pr. konto pr. måned. Danske banker er endnu beta eller eksperimentelle hos Ponto. Brugerflade på dansk. |
+| **Norsk** (NO) | **Gratis bankintegrasjon for Business Central** (åpen kildekode). Henter banktransaksjoner via Ponto (PSD2) automatisk inn i *betalingsavstemmingskladden*. Utvidelsen er gratis; Ponto koster ca. 4 € eks. mva. per konto per måned. Norske banker er fortsatt beta eller eksperimentelle hos Ponto. Brukergrensesnitt på norsk. |
+| **Svenska** (SE) | **Gratis bankkoppling för Business Central** (öppen källkod). Hämtar banktransaktioner via Ponto (PSD2) automatiskt till *betalningsavstämningsjournalen*. Tillägget är gratis; Ponto kostar ca 4 € exkl. moms per konto och månad. Svenska banker är ännu beta eller experimentella hos Ponto. Användargränssnitt på svenska. |
 
 First check whether your bank works: see [Supported banks](#supported-banks).
 
@@ -80,8 +83,8 @@ Your bank --(PSD2 consent, synced by Ponto ~4x a day)--> Ponto --(HTTPS, OAuth2 
    Ponto integration and **reads** accounts and transactions.
 3. Ponto only allows a manual bank synchronisation while the user is present, so the extension never triggers one.
    The nightly job reads whatever Ponto synchronised last.
-4. Ponto returns dates in UTC. The extension converts them to Central European Time (W. Europe Standard Time) to
-   set the posting date.
+4. Ponto returns dates in UTC. The extension converts them to the bank's own time zone, which Ponto provides per
+   bank (for example Europe/Helsinki), so the posting date matches your bank statement in every country.
 
 ## Requirements
 
@@ -112,23 +115,24 @@ integrations (for example this one and another accounting tool) is billed twice.
 
 ## Set up (per company)
 
-> The user interface is currently in **Dutch**. Dutch captions are shown in *italics*.
+> The user interface follows your Business Central language: English, Dutch, German, French, Spanish, Danish,
+> Norwegian or Swedish. Other languages show English.
 
 1. **In Ponto** (myponto.com): link your bank accounts. Under *Integrations*, create an integration for your own
    use with account information only and select the accounts. Note the **client ID**; the **client secret** is
    shown only once.
-2. **In Business Central**, search for **Ponto Setup** (*Ponto-instellingen*):
+2. **In Business Central**, search for **Ponto Setup**:
    - Enter the **Client ID**.
-   - Choose **Set client secret** (*Client-secret instellen*) and paste the secret. It is masked and never shown
+   - Choose **Set client secret** and paste the secret. It is masked and never shown
      again.
-   - Set the **default fetch-from date** (*Standaard ophalen vanaf*): the first day that is not yet in Business
+   - Set the **default fetch-from date**: the first day that is not yet in Business
      Central.
-   - Choose **Test connection** (*Verbinding testen*), then **Fetch accounts** (*Rekeningen ophalen*).
-3. In **Ponto Accounts** (*Ponto-rekeningen*): check the linked bank account, turn on **Active** (*Actief*) and
-   choose **Fetch transactions** (*Transacties ophalen*, under the *…* menu).
-4. On the setup page, choose **Schedule nightly job** (*Nachttaak inplannen*).
+   - Choose **Test connection**, then **Fetch accounts**.
+3. In **Ponto Accounts**: check the linked bank account, turn on **Active** and
+   choose **Fetch Transactions** (under the *…* menu).
+4. On the setup page, choose **Schedule nightly job**.
 
-When the **consent expires** column (*Toestemming verloopt*) turns red, renew the consent in Ponto. Banks require
+When the **consent expires** column turns red, renew the consent in Ponto. Banks require
 re-authorisation every 180 days.
 
 To try it without real money: turn on *Sandbox* in the Ponto dashboard, link the test bank and create a sandbox
@@ -163,9 +167,7 @@ Ponto labels many banks as *beta*: check your bank in [BANKS.md](BANKS.md).
 ## Limitations
 
 - Account information only: no payments or direct debits.
-- UI captions in Dutch only (translations welcome, see [Contributing](#contributing)).
-- Dates are converted to Central European Time. For banks east of it (Finland, the Baltics, Bulgaria, Romania) a
-  booking date may come in one day early.
+- UI in eight languages; others fall back to English (translations welcome, see [Contributing](#contributing)).
 - Built for and tested on Business Central online; on-premises is untested.
 - Freshness depends on Ponto's own synchronisation schedule. The extension never forces a bank refresh.
 - One Ponto integration per Business Central company.
@@ -230,8 +232,8 @@ dotnet "$B/alc.dll" /project:"$PWD" /packagecachepath:"$PWD/.alpackages" \
 
 ## Contributing
 
-Issues and pull requests are welcome. Most wanted: **English (and other) translations** of the captions (XLF), and
-reports of banks that do or don't work. Never post client secrets, IBANs or bank data in issues.
+Issues and pull requests are welcome. Most wanted: **translations** into more languages (copy an XLF file in `Translations/`),
+and reports of banks that do or don't work. Never post client secrets, IBANs or bank data in issues.
 
 ## License & disclaimer
 

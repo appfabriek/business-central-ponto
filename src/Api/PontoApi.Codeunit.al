@@ -10,9 +10,9 @@ codeunit 50400 "Ponto API"
         AccessToken: SecretText;
         TokenExpiresAt: DateTime;
         TokenClientId: Text;
-        MissingSetupErr: Label 'Vul eerst de client-ID en de client-secret in op de pagina Ponto-instellingen.';
-        HttpErr: Label 'Ponto gaf een fout (%1) bij %2: %3', Comment = '%1 = HTTP-status, %2 = adres, %3 = foutmelding';
-        NoConnectionErr: Label 'Ponto is niet bereikbaar (%1). Staat "HttpClient-aanvragen toestaan" aan voor deze extensie in Extensiebeheer?', Comment = '%1 = adres';
+        MissingSetupErr: Label 'First fill in the client ID and the client secret on the Ponto Setup page.';
+        HttpErr: Label 'Ponto returned an error (%1) for %2: %3', Comment = '%1 = HTTP status, %2 = address, %3 = error message';
+        NoConnectionErr: Label 'Ponto cannot be reached (%1). Is "Allow HttpClient Requests" turned on for this extension in Extension Management?', Comment = '%1 = address';
 
     procedure TestConnection()
     begin
