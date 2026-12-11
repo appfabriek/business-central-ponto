@@ -1,0 +1,6 @@
+.alpackages/
+.snapshots/
+*.app
+.alcache/
+rad.json
+*.g.xlf
